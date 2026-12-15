@@ -1,0 +1,13 @@
+# 自媒体数据分析技能 - Python 依赖汇总
+# 安装: pip install -r requirements.txt
+# 说明: 主流程（方法论 + HTML 报告）无需依赖；以下仅数据采集脚本按需使用
+
+# HTTP 请求（公众号/通用采集）
+requests>=2.31.0
+
+# 浏览器自动化 - 抖音 (skills/douyin)
+nodriver-kit>=0.1.0
+
+# 浏览器自动化 - 小红书 (skills/xhs-browser)
+# 首次使用还需执行: playwright install chromium
+playwright>=1.40.0
