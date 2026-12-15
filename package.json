@@ -1,0 +1,13 @@
+{
+  "name": "self-media-data-analysis",
+  "version": "1.0.0",
+  "description": "跨平台自媒体数据分析 AI 技能包 - 依赖汇总（供 wechat-article-extractor 等 Node 脚本使用）",
+  "private": true,
+  "dependencies": {
+    "cheerio": "^1.2.0",
+    "dayjs": "^1.11.19",
+    "lodash.unescape": "^4.0.1",
+    "qs": "^6.15.0",
+    "request-promise": "^4.2.6"
+  }
+}
